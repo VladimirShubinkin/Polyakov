@@ -12,10 +12,10 @@
 
 
 def f(a, b, c):
-    if a == b:
-        return 1
     if a > b or c < 0:
         return 0
+    if a == b:
+        return 1
     if a % 2:
         return f(a + 2, b, c) + f(a * 2, b, c)
     return f(a + 2, b, c) + f(a * 2 + 1, b, c - 1)
